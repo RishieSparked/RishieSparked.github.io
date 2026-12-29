@@ -1,0 +1,1 @@
+import{h as t,i as u}from"./c-5YDRLR6W.js";import{c as o,e as f}from"./c-FVEBBHUA.js";var s=o(f(),1);function p(){let l=t(r=>r.setDpr),m=(0,s.useRef)({n:0,sum:0,level:0});return u((r,n)=>{let e=m.current;e.level>2||n>1||(e.sum+=n,!(++e.n<24)&&(e.sum/e.n>1/32&&(e.level++,l([1,.75,.5][e.level-1])),e.n=e.sum=0))}),null}export{p as a};
